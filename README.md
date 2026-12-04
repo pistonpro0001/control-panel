@@ -129,7 +129,7 @@ The goal is to improve with:
 
 * Better performance
 * Improved UI/UX
-* Cross-environment compatibility (hopefully with Windows someday)
+* Cross-environment compatibility (hopefully with Windows someday, NOT!)
 
 ---
 
